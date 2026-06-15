@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.xlsx
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+*.pyc
+*.toc
+*.pkg
+*.pyz
+
+URL_SISTEMA=http://...
+USUARIO_SISTEMA=...
+SENHA_SISTEMA=...
+URL_CADERNETA=http://bb13/PainelExecutivo/PDV/ComercialLCaderneta.aspx
